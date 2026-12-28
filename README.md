@@ -26,7 +26,7 @@
 | **QR Passport Studio** | Interactive 24-Language Passport Builder | [https://bigde.live/studio](https://bigde.live/studio) |
 | **Free GPSR URL Checker** | Instant Art. 19 Storefront & Listing Audit | [https://bigde.live/checker](https://bigde.live/checker) |
 | **EUR-Lex Technical Guides** | Official Compliance Guides (`EN`, `DE`, `FR`) | [https://bigde.live/guides](https://bigde.live/guides) |
-| **WooCommerce Plugin** | Open-Source GPLv2 WooCommerce Integration | [Yoggurin/woocommerce-bigde-gpsr-passport](https://github.com/Yoggurin/woocommerce-bigde-gpsr-passport) |
+| **WooCommerce Plugin** | Open-Source GPLv2 WooCommerce Integration | [bigde-live/woocommerce-bigde-gpsr-passport](https://github.com/bigde-live/woocommerce-bigde-gpsr-passport) |
 | **Apify GPSR Scanner MCP** | Automated eBay.de & Etsy EU Compliance Auditor | [yoggu/eu-gpsr-compliance-scanner](https://apify.com/yoggu/eu-gpsr-compliance-scanner) |
 | **LLM Reference (`llms.txt`)** | Structured AI/RAG Compliance Corpus | [https://bigde.live/llms.txt](https://bigde.live/llms.txt) |
 
